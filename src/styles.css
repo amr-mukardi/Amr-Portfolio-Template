@@ -1,0 +1,33 @@
+:root { --bg:#0f1311; --card:#18201b; --text:#eef4ef; --muted:#a9b8ad; --accent:#8ef28a; --on:#0f1311; color-scheme:dark; }
+:root[data-theme="light"] { --bg:#f5faf6; --card:#fff; --text:#16201a; --muted:#526158; --accent:#1c7a55; --on:#fff; color-scheme:light; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:110px; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:Poppins,sans-serif; line-height:1.7; }
+[dir="rtl"] body, [dir="rtl"] button { font-family:Tajawal,sans-serif; }
+a { color:inherit; text-decoration:none; }
+header { position:sticky; top:0; z-index:5; background:var(--bg); display:flex; flex-wrap:wrap-reverse; justify-content:space-between; gap:8px; padding:10px 5%; }
+nav { display:flex; gap:16px; overflow-x:auto; white-space:nowrap; max-width:100%; align-items:center; }
+nav a:hover { color:var(--accent); }
+.tools { display:flex; gap:8px; margin-inline-start:auto; }
+button { display:flex; align-items:center; gap:6px; background:var(--card); color:var(--text); border:0; border-radius:20px; padding:6px 14px; cursor:pointer; font:inherit; }
+button img { width:20px; }
+main { max-width:1050px; margin:auto; padding:0 5%; }
+.hero { text-align:center; padding:48px 0; }
+.hero img { width:150px; height:150px; border-radius:50%; object-fit:cover; border:4px solid var(--accent); }
+h1 { font-size:clamp(1.6rem,7vw,3rem); margin:12px 0; }
+h2 { color:var(--accent); }
+section { padding:32px 0; }
+.grid { display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr)); }
+.grid.small { grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr)); }
+article, .card { background:var(--card); border-radius:16px; padding:20px; }
+.card:hover { outline:2px solid var(--accent); }
+.card img { width:100%; border-radius:10px; }
+h3 { margin:6px 0; }
+p, li, small { color:var(--muted); }
+ul { padding-inline-start:0; list-style:none; }
+.chips, .row { display:flex; flex-wrap:wrap; gap:10px; }
+.row { justify-content:center; }
+.chips span { border:1px solid var(--accent); border-radius:20px; padding:2px 12px; font-size:.85rem; }
+.btn { background:var(--accent); color:var(--on); border:1px solid var(--accent); border-radius:24px; padding:8px 20px; font-weight:600; }
+.btn.ghost { background:transparent; color:var(--text); }
+footer { text-align:center; color:var(--muted); padding:24px; }
